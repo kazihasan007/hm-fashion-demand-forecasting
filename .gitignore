@@ -1,0 +1,9 @@
+# H&M data must never be committed: the licence does not allow sharing it
+*.csv
+!results/scores.csv
+!results/scores_by_fold.csv
+data/
+*.zip
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
